@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | NongThanwa</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Anuphan:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <style>
+   
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Portfolio</div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home" data-en="Home" data-th="หน้าแรก">Home</a></li>
+                <li><a href="#about" data-en="About" data-th="เกี่ยวกับฉัน">About</a></li>
+                <li><a href="#works" data-en="Works" data-th="ผลงาน">Works</a></li>
+                <li><a href="#contact" data-en="Contact" data-th="ติดต่อ">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="control-btn lang-toggle" id="lang-toggle" aria-label="Switch Language">TH</button>
+                <button class="control-btn theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero section-animate" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="wrapper">
+                    <div class="static-text" data-en="Hi I'm Thanwa" data-th="สวัสดีครับ ผมธันวา">Hi I'm Thanwa</div>
+                    <div class="typing-line">
+                        <span data-en="I'm an" data-th="ผมเป็น">I'm an</span>
+                        <span class="typed-word" id="typed"></span>
+                    </div>
+                </div>
+                <p data-en="Actor, model, and creative artist based in Bangkok. Passionate about bringing stories to life through compelling performances." data-th="นักแสดง นายแบบ และศิลปินครีเอทีฟในกรุงเทพฯ ผู้มีความหลงใหลในการถ่ายทอดเรื่องราวให้มีชีวิตชีวาผ่านการแสดงที่เต็มไปด้วยพลัง">Actor, model, and creative artist based in Bangkok. Passionate about bringing stories to life through compelling performances.</p>
+                <div class="hero-buttons">
+                    <a href="#works" class="btn btn-primary" data-en="View My Work" data-th="ดูผลงานของฉัน">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary" data-en="Get in Touch" data-th="ติดต่อพูดคุย">Get in Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&h=500&fit=crop" alt="Thanwa Portrait">
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-animate" id="about">
+        <h2 class="section-title" data-en="About Me" data-th="เกี่ยวกับฉัน">About <span>Me</span></h2>
+        <p class="section-subtitle" data-en="With over a decade of experience in the entertainment industry, I've had the privilege of working on numerous projects that have shaped my artistic journey." data-th="ด้วยประสบการณ์ในวงการบันเทิงที่สั่งสมมา ฉันได้รับโอกาสอันมีค่าในการร่วมงานในหลากหลายโปรเจกต์ ซึ่งช่วยหล่อหลอมเส้นทางศิลปินของฉันจนถึงทุกวันนี้">With over a decade of experience in the entertainment industry, I've had the privilege of working on numerous projects that have shaped my artistic journey.</p>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label" data-en="Projects" data-th="โปรเจกต์รวม">Projects</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">2+</div>
+                <div class="stat-label" data-en="Years Experience" data-th="ปีที่โลดเล่น">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6</div>
+                <div class="stat-label" data-en="Awards" data-th="รางวัลการันตี">Awards</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">150K</div>
+                <div class="stat-label" data-en="Followers" data-th="ผู้ติดตาม">Followers</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-animate" id="works">
+        <h2 class="section-title" data-en="Featured Works" data-th="ผลงานเด่น">Featured <span>Works</span></h2>
+        <p class="section-subtitle" data-en="A collection of my most notable projects and collaborations" data-th="รวบรวมโปรเจกต์เด่นและการร่วมงานชิ้นสำคัญทั้งหมดที่ผ่านมา">A collection of my most notable projects and collaborations</p>
+        
+        <div class="works-grid">
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&h=500&fit=crop" alt="Project 1">
+                <div class="work-card-overlay">
+                    <h3 data-en="Drama Series" data-th="ละครซีรีส์">Drama Series</h3>
+                    <p data-en="Lead Role • 2024" data-th="นักแสดงนำ • 2024">Lead Role • 2024</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&h=500&fit=crop" alt="Project 2">
+                <div class="work-card-overlay">
+                    <h3 data-en="Feature Film" data-th="ภาพยนตร์ฟอร์มยักษ์">Feature Film</h3>
+                    <p data-en="Supporting Role • 2023" data-th="นักแสดงสมทบ • 2023">Supporting Role • 2023</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=800&h=500&fit=crop" alt="Project 3">
+                <div class="work-card-overlay">
+                    <h3 data-en="Brand Campaign" data-th="แคมเปญแบรนด์ดัง">Brand Campaign</h3>
+                    <p data-en="Model • 2024" data-th="นายแบบหลัก • 2024">Model • 2024</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&h=500&fit=crop" alt="Project 4">
+                <div class="work-card-overlay">
+                    <h3 data-en="Music Video" data-th="มิวสิควิดีโอ">Music Video</h3>
+                    <p data-en="Featured Artist • 2023" data-th="ศิลปินรับเชิญ • 2023">Featured Artist • 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact section section-animate" id="contact">
+        <h2 class="section-title" data-en="Let's Work Together" data-th="มาร่วมงานกันเถอะ">Let's Work <span>Together</span></h2>
+        <p class="section-subtitle" data-en="Interested in collaboration? Feel free to reach out." data-th="หากสนใจร่วมงานหรือติดต่อโปรเจกต์ สามารถส่งข้อมูลมาได้เลยครับ">Interested in collaboration? Feel free to reach out.</p>
+        <div>
+            <a href="mailto:hello@example.com" class="contact-email">hello@example.com</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 NongThanwa. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // SMART INTERSECTION OBSERVER
+        const observerOptions = { 
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px' 
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible'); 
+                    observer.unobserve(entry.target); 
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section-animate').forEach(el => observer.observe(el));
+
+        // Hamburger Menu Elements
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+        //real smooth
+        function getNavHeight() {
+    return document.querySelector('nav').getBoundingClientRect().height;
+}
+
+function easeInOutCubic(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+}
+
+function smoothScrollTo(targetY, duration = 700) {
+    const startY = window.scrollY;
+    const distance = targetY - startY;
+    let startTime = null;
+
+    function step(currentTime) {
+        if (!startTime) startTime = currentTime;
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const ease = easeInOutCubic(progress);
+
+        window.scrollTo(0, startY + distance * ease);
+
+        if (progress < 1) {
+            requestAnimationFrame(step);
+        }
+    }
+
+    requestAnimationFrame(step);
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('active');
+
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+
+        const targetEl = document.querySelector(targetId);
+        if (!targetEl) return;
+
+        const offset = targetEl.getBoundingClientRect().top + window.scrollY - getNavHeight() - 16;
+        smoothScrollTo(offset, 750);
+    });
+});
+        // Language Switcher Configuration
+        let currentLang = localStorage.getItem('lang') || 'en';
+        const langToggleBtn = document.getElementById("lang-toggle");
+
+        const typingDictionary = {
+            en: ["Actor", "Model", "Artist"],
+            th: ["นักแสดง", "นายแบบ", "ศิลปิน"]
+        };
+
+        function updateLanguageUI() {
+            document.querySelectorAll('[data-en]').forEach(el => {
+                const text = el.getAttribute(`data-${currentLang}`);
+                
+                if (el.classList.contains('section-title') || el.tagName === 'H2') {
+                    const words = text.split(' ');
+                    if(words.length > 1) {
+                        const lastWord = words.pop();
+                        el.innerHTML = words.join(' ') + ` <span>${lastWord}</span>`;
+                        return;
+                    } else if (currentLang === 'th' && text.length > 2) {
+                        const breakPoint = text.length - 2;
+                        el.innerHTML = text.slice(0, breakPoint) + `<span>${text.slice(breakPoint)}</span>`;
+                        return;
+                    }
+                }
+                el.textContent = text;
+            });
+            langToggleBtn.textContent = currentLang === 'en' ? 'TH' : 'EN';
+            localStorage.setItem('lang', currentLang);
+            wi = 0; ci = 0; deleting = false;
+        }
+
+        langToggleBtn.onclick = () => {
+            currentLang = currentLang === 'en' ? 'th' : 'en';
+            updateLanguageUI();
+        };
+
+        // Multi-Language Typing Effect
+        let wi = 0, ci = 0, deleting = false;
+        const typedWordEl = document.getElementById("typed");
+
+        function tick() {
+            const currentWordsArr = typingDictionary[currentLang];
+            const word = currentWordsArr[wi];
+            
+            if (!deleting) {
+                ci++;
+                typedWordEl.textContent = word.slice(0, ci);
+                if (ci === word.length) {
+                    deleting = true;
+                    setTimeout(tick, 1500);
+                    return;
+                }
+                setTimeout(tick, 110);
+            } else {
+                ci--;
+                typedWordEl.textContent = word.slice(0, ci);
+                if (ci === 0) {
+                    deleting = false;
+                    wi = (wi + 1) % currentWordsArr.length;
+                    setTimeout(tick, 400);
+                    return;
+                }
+                setTimeout(tick, 60);
+            }
+        }
+
+        updateLanguageUI();
+        tick();
+
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById("theme-toggle");
+        const themeIcon = themeBtn.querySelector("i");
+
+        if (localStorage.theme === "light") {
+            document.body.classList.add("light");
+            themeIcon.className = "fas fa-sun";
+        }
+
+        themeBtn.onclick = () => {
+            document.body.classList.toggle("light");
+            if (document.body.classList.contains("light")) {
+                localStorage.theme = "light";
+                themeIcon.className = "fas fa-sun";
+            } else {
+                localStorage.theme = "dark";
+                themeIcon.className = "fas fa-moon";
+            }
+        };
+    </script>
+</body>
+</html>
